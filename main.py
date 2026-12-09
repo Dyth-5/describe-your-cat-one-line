@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Describe Your Cat in One Line.
 
-One line that carries the whole cat: orange, one brain cell on
+One line that carries the whole cat — looks, behaviour, crimes and all: orange, one brain cell on
 a timeshare, a 4 a.m. breakfast ritual for food already eaten,
-four murdered houseplants, and a pillow he treats as his property.
+four murdered houseplants, one curtain, and a pillow he treats as his property.
 """
 import os
 
